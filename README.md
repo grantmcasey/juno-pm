@@ -2,7 +2,7 @@
 
 > _(one-line pitch: what Juno does, for whom, in one sentence)_
 
-_Your name · cohort · date_
+Grant Casey, Dec 2026 Product School cohort
 
 This repo is my final project for the **AI Product Management Certification**. Each module's artifact lives in its own folder.
 
