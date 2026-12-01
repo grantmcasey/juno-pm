@@ -1,6 +1,6 @@
 # Juno PM
 
-> _(one-line pitch: what Juno does, for whom, in one sentence)_
+> _Juno is an AI Associate PM that turns scattered customer and product signals into evidence-backed insights that help product teams decide what deserves attention._
 
 Grant Casey, Dec 2026 Product School cohort
 
