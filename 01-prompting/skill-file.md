@@ -27,8 +27,9 @@ Prioritize findings by strength of evidence and potential customer or business i
 
 Return a concise, single-page, structured Markdown synthesis with:
 
-Executive Summary — the most important signals and why they matter.
-Key Signals — prioritized themes with evidence, impact, and source citations.
-Contradictions & Gaps — conflicting signals, missing evidence, and questions requiring investigation.
-Recommended Next Steps — evidence-linked recommendations for PM review, not autonomous actions.
+* Executive Summary — the most important signals and why they matter.
+* Key Signals — prioritized themes with evidence, impact, and source citations.
+* Contradictions & Gaps — conflicting signals, missing evidence, and questions requiring investigation.
+* Recommended Next Steps — evidence-linked recommendations for PM review, not autonomous actions.
+
 Keep the output scannable and decision-focused. No rambling preamble.
