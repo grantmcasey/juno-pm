@@ -1,23 +1,68 @@
-# Harness Sketch
+# AI PRD · Juno
 
-Describe Juno's role and task: Juno is the AI Associate PM that reviews the prioritized backlog and all decision inputs before sprint/quarterly planning in order to surfaces evidence, assumptions, and uncertainty that suggest a prioritization decision deserves another look.
+> Module 3 · Write an AI PRD Engineers Can Build from. The AI product requirements doc specifying all six harness surfaces, built with the **M3 · AI PRD Builder** (archetype and starting settings from the **M3 · Harness Architecture Decider**). Paste the tool's markdown over this file.
 
-_Rough first pass, Module 3 Lab 1. Not the AI PRD._
+## Problem & user
 
-## 01 · Context
-Juno sees the current Product Roadmap as the baseline plan, then reviews it against the Product Strategy One-Pager, Engineering Capacity Note, Sales Pipeline Snapshot, and Raw Signals to identify evidence that supports or challenges existing prioritization decisions.
+_The user problem and who has it._
 
-## 02 · Tools
-Juno can read the planning inputs; compare evidence against the current roadmap; draft proposed priority and Epic timeline changes; email the proposal to a defined PM review list; and post it to the designated Product Planning Slack channel. It cannot modify roadmap or backlog tickets, email unapproved recipients, or post through any other channel.
+_____
 
-## 03 · Loop
-Juno may make up to 3 passes per planning review. The first identifies potential priority changes, the second checks those recommendations against the available evidence and constraints, and the third resolves remaining conflicts or uncertainty. After 3 passes, it stops and surfaces unresolved issues for PM review rather than continuing to iterate.
+## The harness
 
-## 04 · Memory
-Juno remembers past planning outputs, including recommended priorities, timeline shifts, rationale, uncertainty, and the decisions ultimately made. It uses that history in future reviews to account for prior commitments, follow up on earlier recommendations, assess how past decisions played out, and propose new ideas based on what has changed. Raw source inputs are refreshed each review rather than carried forward as current facts.
+| Surface | Specification |
+|---|---|
+| 01 Context | _what Juno gets to see_ |
+| 02 Tools | _the verb list_ |
+| 03 Loop | _turn ceiling and escalation_ |
+| 04 Memory | _what persists, at what scope_ |
+| 05 Permissions | _read … · draft … · write … · send …_ |
+| 06 Verification | _the check before output ships_ |
 
-## 05 · Permissions
-Juno may automatically read and compare planning inputs, review past planning decisions, and draft proposed priority and timeline changes. Sending the resulting recommendation to the defined PM email list or posting it to the Product Planning Slack channel requires human confirmation. Updating roadmap or backlog tickets, emailing other recipients, and posting to other channels remain blocked.
+## 01 Context · Data Requirements
 
-## 06 · Verification
-There is no formal verification in the current prototype. Juno should receive PM feedback on its recommendations, especially which prioritization decisions were ultimately made and why. Those decisions and subsequent outcomes should feed future reviews so Juno can compare its recommendations with what the team chose and how those choices played out.
+- **Required sources:** _name actual systems and documents, not "internal docs."_
+- **Deliberate exclusions:** _what you left out, and why._
+- **SLA of truth:** _how fast a change in a source becomes a change in the answer._
+- **When a source is unreachable:** _fail loudly, or degrade how?_
+
+## 02 Tools · System Capabilities
+
+- **The verb list:** _every function Juno may call, with its side-effect class (read / draft / write / send)._
+- **Deliberate omissions:** _the tools you did not build, and why. Name at least one._
+
+## 03 Loop · AI Costs & Latency
+
+- **Turn ceiling:** _e.g. 5 turns per request._
+- **Escalation trigger:** _what makes it stop and hand back to a human._
+- **Latency and cost target:** _e.g. p95 under 8s, under $0.12 per task._
+
+## 04 Memory · Data Requirements
+
+- **What persists, at what scope:** _turn, session, user, or team._
+- **Expiry:** _TTL per fact._
+- **Write rules:** _who outranks the model when a human disagrees._
+
+## 05 Permissions · AI Risks & Mitigations
+
+| Side-effect class | Tier |
+|---|---|
+| read | _auto / confirm / blocked_ |
+| draft | _auto / confirm / blocked_ |
+| write | _auto / confirm / blocked_ |
+| send | _auto / confirm / blocked_ |
+
+**Justification:** _blast radius and recoverability for each non-obvious tier._
+
+## 06 Verification · AI Testing & Measurement
+
+- **The check before output ships:** _what is checked, against what bar._
+- **Failure behaviour:** _what happens when the check fails. Silently dropping the output is never the answer._
+
+## Eval plan
+
+_Stub. Module 5 fills this in: the human eval rubric in `05-evals/human-rubric.md`, with its pass bar._
+
+## Out of scope
+
+_Any capability not in the verb list, and any action tiered `blocked`. Both are decisions on the record, not omissions._
