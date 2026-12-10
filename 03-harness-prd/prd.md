@@ -31,7 +31,13 @@ Juno must retrieve the latest available version of every required source at the 
 
 **The verb list**
 
-Juno can read the planning inputs; compare evidence against the current roadmap; draft proposed priority and Epic timeline changes; email the proposal to a defined PM review list; and post it to the designated Product Planning Slack channel. It cannot modify roadmap or backlog tickets, email unapproved recipients, or post through any other channel.
+Juno can read the planning inputs from:
+* JIRA,
+* the github sourced roadmap,
+* emails addressed to the product team distro list (like Engineering Capacity)
+* raw signals made available through a shared drive (by PMs)
+* Sales Ops CRM - an API configured by Sales Ops and Product together, directly for Product consumption (and Juno).
+Juno can compare evidence against the current roadmap; draft proposed priority and Epic timeline changes; email the proposal to a defined PM review list; and post it to the designated Product Planning Slack channel. It cannot modify roadmap or backlog tickets, email unapproved recipients, or post through any other channel.
 
 **Deliberate omissions**
 
